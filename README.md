@@ -20,7 +20,7 @@ KETI 지능로보틱스연구센터 · STAR TEAM.
 순수 정적 HTML/CSS — 빌드 없음. GitHub Pages(main 브랜치 루트)에서 그대로 서빙됩니다.
 로컬 미리보기: `python3 -m http.server 8000`
 
-아키텍처 요약과 조직 프로필의 미리보기는 큰 기능 업데이트나 구조 변경 때 함께 갱신합니다. 작은 중간 버전·패치마다 다시 게시하지 않습니다. 상세 구조는 [Architecture Studio](https://rockcraft.xyz/architecture-studio/)에서 봅니다.
+아키텍처 요약과 조직 프로필의 미리보기는 큰 기능 업데이트나 구조 변경 때 함께 갱신합니다. 작은 중간 버전·패치마다 다시 게시하지 않습니다. 상세 구조는 [Architecture Studio](https://nexus.re.kr/architecture-studio/)에서 봅니다.
 
 > `demo.html` 의 3D(맵 관제 ⧊ 3D · 콕핏 디지털 트윈)는 `esm.sh` 에서 three.js 를 받아옵니다.
 > 오프라인이면 3D 토글이 토스트로 안내되고 트윈은 2D SVG 로 폴백합니다 — 나머지 기능은 그대로 동작합니다.
